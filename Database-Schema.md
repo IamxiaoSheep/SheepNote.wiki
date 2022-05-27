@@ -27,7 +27,7 @@ We assume 5 databases.
   title: text
 ```
 
-### The Tags
+## The Tags
 ```
   id:PK
   note.id: integer
@@ -35,8 +35,17 @@ We assume 5 databases.
 ```
 
 
+## The References for the Table
+```
 
+Ref: "users"."id" < "NoteBook"."user_id"
 
+Ref: "NoteBook"."id" < "Notes"."notebook_id"
+
+Ref: "Notes"."id" < "CrossOverTable"."notes_id"
+
+Ref: "Tags"."id" < "CrossOverTable"."tags_id"
+```
 //// -- LEVEL 1
 //// -- Tables and References
 
