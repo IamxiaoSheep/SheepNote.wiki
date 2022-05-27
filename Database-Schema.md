@@ -77,7 +77,6 @@ Table Notes {
   title string
 }
 
-// Ref: order_items.product_id > products.id
 
 Table Tags {
   id int [pk] // primary key
