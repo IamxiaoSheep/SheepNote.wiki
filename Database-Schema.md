@@ -1,8 +1,8 @@
 We assume 5 databases.
 
-## The Users:
+## The Users Table:
 
-``` users table {
+``` 
   id: PK
   username: unique, not null,
   name: unique, not null,
@@ -10,5 +10,11 @@ We assume 5 databases.
   hashedPassword: not null
 ```
 
+## The NoteBook Table
+```
+  id: PK
+  title: not null
+  user.id: integer
+```  
 
 
