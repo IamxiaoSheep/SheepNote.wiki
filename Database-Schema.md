@@ -8,7 +8,7 @@ We assume 5 databases.
   name: unique, not null,
   email: unique, not null
   hashedPassword: not null
-} ```
+```
 
 
 
