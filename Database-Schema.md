@@ -64,10 +64,6 @@ Table NoteBook {
   user_id intger
  }
 
-// Creating references
-// You can also define relaionship separately
-// > many-to-one; < one-to-many; - one-to-one
-// Ref: merchants.country_code > countries.code
 
 //----------------------------------------------//
 
