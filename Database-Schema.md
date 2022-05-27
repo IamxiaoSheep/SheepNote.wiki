@@ -1,5 +1,7 @@
 We assume 5 databases.
 
+![Untitled](https://user-images.githubusercontent.com/96637410/170634227-1b2b97ff-0514-4811-a2e1-d9918a3eb5f1.png)
+
 ## The Users Table:
 
 ``` 
